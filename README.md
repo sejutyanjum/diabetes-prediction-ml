@@ -15,6 +15,7 @@ Five classification algorithms were implemented and evaluated:
 ## Dataset
 
 The project uses the Pima Indians Diabetes Dataset.
+Source: https://raw.githubusercontent.com/RazanAldhafian/Pima-Indians-Diabetes/main/diabetes.csv
 
 - **Total records:** 768
 - **Features:** 8
